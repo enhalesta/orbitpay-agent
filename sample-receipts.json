@@ -1,0 +1,101 @@
+{
+  "agent": "GDSKQMBTR2T3OA5FI26BD3T5AADSLZ6IDWCTFO7NCPD672WEVPECAIO2",
+  "services": {
+    "script": {
+      "name": "Script writer (LLM)",
+      "price": 0.3,
+      "account": "GBFPRUIVOFLTATLQJXGWWKBKIBAJMGH3XNSTDD2ARVGSBIDKBNVLA7A5"
+    },
+    "tts": {
+      "name": "Text-to-speech narration",
+      "price": 0.45,
+      "account": "GC3GRHCI3BR4C5HV765JX4DFKDWS77LXHF3MO33NHVJT66MWJC6VDCG4"
+    },
+    "render": {
+      "name": "Video render (720x1280)",
+      "price": 0.8,
+      "account": "GAAPJK55V5BZLYAYQTXQOBJU426MZKJ56LAL2TIADBX6HDYS4VB4NSN4"
+    },
+    "upload": {
+      "name": "Upload + scheduling",
+      "price": 0.15,
+      "account": "GDJSY6Z4OJPN2JITWSUN4PRCHYJ47YLDUEMDKDJKS7KIYNAYEYWBZLLH"
+    }
+  },
+  "budgetCapXlm": 2,
+  "spentXlm": 2,
+  "receipts": [
+    {
+      "jobId": "video-01-script",
+      "service": "script",
+      "serviceName": "Script writer (LLM)",
+      "price": 0.3,
+      "status": "paid",
+      "txHash": "67643c43efb78e5ac0fdb58877a6744e1a6d646f9f27c93c0ef187cde28aedce",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/67643c43efb78e5ac0fdb58877a6744e1a6d646f9f27c93c0ef187cde28aedce",
+      "at": "2026-12-19T03:55:40.435Z"
+    },
+    {
+      "jobId": "video-01-tts",
+      "service": "tts",
+      "serviceName": "Text-to-speech narration",
+      "price": 0.45,
+      "status": "paid",
+      "txHash": "b2217a2bbfa577db1307ab48e570c885bfe5e7d761a15eebbcb80f0be53650d7",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/b2217a2bbfa577db1307ab48e570c885bfe5e7d761a15eebbcb80f0be53650d7",
+      "at": "2026-12-19T03:55:46.230Z"
+    },
+    {
+      "jobId": "video-01-render",
+      "service": "render",
+      "serviceName": "Video render (720x1280)",
+      "price": 0.8,
+      "status": "paid",
+      "txHash": "bc82855e73f08e6dc6d8bab69908650c252b6d2d9fdc2898b591f695575f8745",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/bc82855e73f08e6dc6d8bab69908650c252b6d2d9fdc2898b591f695575f8745",
+      "at": "2026-12-19T03:55:50.240Z"
+    },
+    {
+      "jobId": "video-01-upload",
+      "service": "upload",
+      "serviceName": "Upload + scheduling",
+      "price": 0.15,
+      "status": "paid",
+      "txHash": "5823b3cb1e93602a049c9f4a505d68ace29d9ad54a2b2645336f43fd2fcdc3d9",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/5823b3cb1e93602a049c9f4a505d68ace29d9ad54a2b2645336f43fd2fcdc3d9",
+      "at": "2026-12-19T03:55:55.435Z"
+    },
+    {
+      "jobId": "video-02-script",
+      "service": "script",
+      "serviceName": "Script writer (LLM)",
+      "price": 0.3,
+      "status": "paid",
+      "txHash": "7f09ec1a7651cf9bd1dfb5a30c71f1fb82667408cb4d46dc4df1eb126c7e3ded",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/7f09ec1a7651cf9bd1dfb5a30c71f1fb82667408cb4d46dc4df1eb126c7e3ded",
+      "at": "2026-12-19T03:56:01.235Z"
+    },
+    {
+      "jobId": "video-02-tts",
+      "service": "tts",
+      "price": 0.45,
+      "status": "refused-budget-cap",
+      "at": "2026-12-19T03:56:01.235Z"
+    },
+    {
+      "jobId": "video-02-render",
+      "service": "render",
+      "price": 0.8,
+      "status": "refused-budget-cap",
+      "at": "2026-12-19T03:56:01.235Z"
+    },
+    {
+      "jobId": "video-02-upload",
+      "service": "upload",
+      "price": 0.15,
+      "status": "refused-budget-cap",
+      "at": "2026-12-19T03:56:01.236Z"
+    }
+  ],
+  "generatedAt": "2026-12-19T03:56:01.237Z"
+}

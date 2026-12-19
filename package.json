@@ -1,0 +1,14 @@
+{
+  "name": "orbitpay-agent",
+  "version": "0.1.0",
+  "description": "AI content agent that pays for TTS/render/upload services per use in XLM on Stellar testnet, with a hard budget cap and on-chain receipts.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo": "node src/agent.mjs",
+    "dashboard": "node src/server.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0"
+  }
+}
